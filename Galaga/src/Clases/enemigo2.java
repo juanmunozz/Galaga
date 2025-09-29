@@ -9,7 +9,7 @@ public class enemigo2 {
 	
     // Entradas
     public int x, y;
-    private panel panel;
+    private GamePanel panel;
     
     public int width = 60;
     public int height = 80;
@@ -19,7 +19,7 @@ public class enemigo2 {
     private Image sprite;
     public javax.swing.Timer ataqueTimer;
     
-    public enemigo2(int startX, int startY, panel panel) {
+    public enemigo2(int startX, int startY, GamePanel panel) {
         this.x = startX;
         this.y = startY;
         this.panel = panel;

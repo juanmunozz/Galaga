@@ -9,7 +9,7 @@ public class enemigo1 {
     // Entradas
     public int x, y;
     public int speed;
-    public pj player;
+    public Player player;
 
     public int width = 50;
     public int height = 45;
@@ -41,7 +41,7 @@ public class enemigo1 {
 
     private long attackStartTime = -1;
 
-    public enemigo1(int startX, int startY, int speed, pj player, int direccion_inicial) {
+    public enemigo1(int startX, int startY, int speed, Player player, int direccion_inicial) {
         this.x = startX;
         this.y = startY;
         this.speed = speed;

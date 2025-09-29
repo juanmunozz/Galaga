@@ -6,7 +6,7 @@ import java.awt.image.RescaleOp;
 import java.awt.Image;
 import javax.swing.ImageIcon;
 
-// TANQUES //PROVISORIO TODAVIA ESTA EN DESARROLLO
+// TANQUES
 public class boss {
     
     public int x, y;

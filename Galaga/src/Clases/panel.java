@@ -99,7 +99,13 @@ public class panel extends JPanel implements ActionListener {
         super.paintComponent(g);
         
         g.drawImage(
-        		nivelToFondo(nivel),0,0,getWidth(),getHeight(),this);
+        		nivelToFondo(nivel),
+        		0,
+        		0,
+        		getWidth(),
+        		getHeight(),
+        		this       		
+        		);
         
         g.setColor(new Color(0,0,0,200));
         g.fillRect(0,0,getWidth(),getHeight());
